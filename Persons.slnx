@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Persons.DAL.Test/Persons.DAL.Test.csproj" />
+  <Project Path="Persons.DAL/Persons.DAL.csproj" />
+  <Project Path="Persons.Models/Persons.Models.csproj" />
+</Solution>
